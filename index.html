@@ -36,7 +36,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Top Bar */
     .topbar {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
@@ -69,13 +68,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
-    }
-
-    .brand-mark img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
     }
 
     .brand-text strong {
@@ -100,14 +92,12 @@
       border-radius: 6px;
     }
 
-    /* Main Container */
     .container {
       max-width: 780px;
       margin: 0 auto;
       padding: 20px;
     }
 
-    /* Cards */
     .section {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -180,7 +170,6 @@
       background: var(--navy-hover);
     }
 
-    /* Green Go Safety Notice */
     .green-go {
       margin-top: 18px;
       background: var(--green-bg);
@@ -237,7 +226,6 @@
       padding: 10px 14px;
     }
 
-    /* Headings */
     h2 {
       font-size: 17px;
       font-weight: 700;
@@ -251,7 +239,6 @@
       margin-bottom: 16px;
     }
 
-    /* Features List */
     .feature-list {
       list-style: none;
       display: grid;
@@ -277,7 +264,6 @@
       color: var(--muted);
     }
 
-    /* Compact 2x2 Screenshot Grid */
     .grid-shots {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -327,7 +313,6 @@
       color: var(--muted);
     }
 
-    /* Hindi Installation Steps */
     .steps {
       list-style: none;
       counter-reset: step-counter;
@@ -412,7 +397,6 @@
       padding: 12px 20px 28px;
     }
 
-    /* Lightbox */
     .modal {
       display: none;
       position: fixed;
@@ -470,13 +454,10 @@
 </head>
 <body>
 
-  <!-- TOP HEADER -->
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-mark" id="logoBox">
-          <img src="images/logo.png" alt="DPR" onerror="this.remove(); document.getElementById('logoBox').textContent='DPR';" />
-        </div>
+        <div class="brand-mark">DPR</div>
         <div class="brand-text">
           <strong>DPR Mobile App</strong>
           <span>Daily Progress Report</span>
@@ -488,7 +469,6 @@
 
   <main class="container">
 
-    <!-- DOWNLOAD HERO -->
     <section class="section hero">
       <div class="safe-pill">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -504,10 +484,10 @@
       <div class="meta-row">
         <span>Platform: <strong>Android (.apk)</strong></span>
         <span>File Size: <strong>~2.75 MB</strong></span>
-        <span>Access: <strong>Direct Download</strong></span>
+        <span>Access: <strong>Direct Download (No Login)</strong></span>
       </div>
 
-      <a class="btn-primary js-apk-link" href="https://drive.google.com/uc?export=download&id=1l8AmvYDA2GGhYvCzLPIX98JGBlIhovCo" download="DPR.apk">
+      <a class="btn-primary" href="./DPR.apk" download="DPR.apk">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
           <polyline points="7 10 12 15 17 10"/>
@@ -516,7 +496,6 @@
         Download DPR App (APK)
       </a>
 
-      <!-- GREEN GO SAFETY ASSURANCE (ENGLISH & HINDI) -->
       <div class="green-go" role="status">
         <div class="green-go-title">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -542,7 +521,6 @@
       </div>
     </section>
 
-    <!-- KEY FEATURES -->
     <section class="section">
       <h2>Key Features (मुख्य विशेषताएँ)</h2>
       <p class="section-sub">साइट रिपोर्टिंग को तेज़ और व्यवस्थित रखने के लिए आवश्यक टूल्स:</p>
@@ -566,15 +544,14 @@
       </ul>
     </section>
 
-    <!-- APP SCREENSHOTS -->
     <section class="section">
       <h2>How It Works (ऐप उपयोग गाइड)</h2>
       <p class="section-sub">बड़ी फोटो देखने के लिए किसी भी स्टेप पर टैप करें।</p>
 
       <div class="grid-shots">
-        <div class="shot" onclick="openModal('images/step1.png')">
+        <div class="shot" onclick="openModal('./step1.png')">
           <div class="shot-thumb">
-            <img src="images/step1.png" alt="Step 1: Login" />
+            <img src="./step1.png" alt="Step 1: Login" />
           </div>
           <div class="shot-label">
             <strong>Step 1: Login</strong>
@@ -582,9 +559,9 @@
           </div>
         </div>
 
-        <div class="shot" onclick="openModal('images/step2.png')">
+        <div class="shot" onclick="openModal('./step2.png')">
           <div class="shot-thumb">
-            <img src="images/step2.png" alt="Step 2: Worker Check-In" />
+            <img src="./step2.png" alt="Step 2: Worker Check-In" />
           </div>
           <div class="shot-label">
             <strong>Step 2: Worker Check-In</strong>
@@ -592,9 +569,9 @@
           </div>
         </div>
 
-        <div class="shot" onclick="openModal('images/step3.png')">
+        <div class="shot" onclick="openModal('./step3.png')">
           <div class="shot-thumb">
-            <img src="images/step3.png" alt="Step 3: DPR Entry" />
+            <img src="./step3.png" alt="Step 3: DPR Entry" />
           </div>
           <div class="shot-label">
             <strong>Step 3: DPR Entry</strong>
@@ -602,9 +579,9 @@
           </div>
         </div>
 
-        <div class="shot" onclick="openModal('images/step4.png')">
+        <div class="shot" onclick="openModal('./step4.png')">
           <div class="shot-thumb">
-            <img src="images/step4.png" alt="Step 4: Reports" />
+            <img src="./step4.png" alt="Step 4: Reports" />
           </div>
           <div class="shot-label">
             <strong>Step 4: Download &amp; Share</strong>
@@ -614,7 +591,6 @@
       </div>
     </section>
 
-    <!-- HINDI INSTALL GUIDE -->
     <section class="section">
       <h2>Installation Guide (हिंदी में इंस्टॉल करने का तरीका)</h2>
       <p class="section-sub">सिर्फ Android फोन के लिए नीचे दिए गए 5 आसान स्टेप्स फॉलो करें:</p>
@@ -642,7 +618,7 @@
       </div>
 
       <div class="bottom-cta">
-        <a class="btn-primary js-apk-link" href="https://drive.google.com/uc?export=download&id=1l8AmvYDA2GGhYvCzLPIX98JGBlIhovCo" download="DPR.apk">
+        <a class="btn-primary" href="./DPR.apk" download="DPR.apk">
           Download DPR App (APK)
         </a>
         <!-- Replace 918007389008 with your 10-digit mobile number with 91 -->
@@ -658,19 +634,12 @@
     DPR Mobile Application • Custom Professional Site Reporting Tool
   </footer>
 
-  <!-- IMAGE PREVIEW MODAL -->
   <div id="modal" class="modal" onclick="closeModal()">
     <button class="modal-close" aria-label="Close" onclick="closeModal()">×</button>
     <img id="modalImg" src="" alt="Screenshot Preview" onclick="event.stopPropagation()" />
   </div>
 
   <script>
-    const APK_URL = "https://drive.google.com/uc?export=download&id=1l8AmvYDA2GGhYvCzLPIX98JGBlIhovCo";
-
-    document.querySelectorAll(".js-apk-link").forEach((link) => {
-      link.href = APK_URL;
-    });
-
     function openModal(src) {
       document.getElementById("modalImg").src = src;
       document.getElementById("modal").classList.add("open");
